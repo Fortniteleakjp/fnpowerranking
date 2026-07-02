@@ -117,3 +117,9 @@ go run fetch_power_rankings.go NAC 2
 | `sample_output.json` | 実データによる出力サンプル（NAC 先頭25件） |
 | `package.json` / `tsconfig.json` | JS/TS 実行用の設定 |
 "# fnpowerranking" 
+
+---
+
+## クレジット
+
+本プロジェクトのコードは **Claude Code** を使用して制作しました。

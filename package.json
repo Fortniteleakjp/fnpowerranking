@@ -1,0 +1,16 @@
+{
+  "name": "fnpowerranking",
+  "version": "1.0.0",
+  "description": "Fortnite Power Rankings 順位表を公式サイトの内部API(.data ローダー)から取得して JSON 出力する",
+  "private": true,
+  "scripts": {
+    "start:js": "node fetch_power_rankings.js",
+    "start:ts": "tsx fetch_power_rankings.ts",
+    "build:ts": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
